@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DD Analysis — Data-Driven Sports Insights</title>
+  <meta name="description" content="DD Analysis delivers sharp, data-driven football insights, weekly breakdowns, and transfer analysis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="DD Analysis — Data-Driven Sports Insights">
+  <meta property="og:description" content="Weekly football analytics, smarter takes, clean visuals.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ddanalysis.co.uk/">
+  <meta property="og:image" content="https://ddanalysis.co.uk/assets/og-image.png">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="/assets/logo.svg" alt="DD Analysis logo" class="logo">
+        <span>DD Analysis</span>
+      </a>
+      <nav class="menu">
+        <a href="#about">About</a>
+        <a href="#features">What We Do</a>
+        <a href="#newsletter">Subscribe</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="copy">
+          <h1>Data‑driven football insights.<br><span class="accent">Short. Sharp. Useful.</span></h1>
+          <p>Weekly analysis across Premier League & Europe: xG trends, transfer value deltas, and tactical breakdowns—no fluff.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#newsletter">Get weekly insights</a>
+            <a class="btn ghost" href="#features">Explore features</a>
+          </div>
+          <div class="socials">
+            <a href="https://www.youtube.com/@DD.ANALYSIS" target="_blank" rel="noopener">YouTube</a>
+            <span>•</span>
+            <a href="https://instagram.com/dd.analysis" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card">
+            <h3>This week’s statline</h3>
+            <ul>
+              <li><strong>Brentford:</strong> Mbeumo +7.88 xG overperformance</li>
+              <li><strong>PSG:</strong> UCL final 5–0 with 0.87 xG</li>
+              <li><strong>Barça:</strong> 201 offsides provoked in 36 matches</li>
+            </ul>
+            <p class="muted">Want more? Subscribe below.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container grid-2">
+        <div>
+          <h2>Built for busy fans & pros</h2>
+          <p>We turn dense football data into punchy visuals and scripts you can post today. Ideal for creators, scouts, and fans who want signal over noise.</p>
+        </div>
+        <div class="card">
+          <h3>Content formats</h3>
+          <ul class="tick">
+            <li>60–90s reels with on‑screen stats</li>
+            <li>Weekly long‑form breakdowns</li>
+            <li>Transfer value trackers</li>
+            <li>Data‑backed hot takes (with receipts)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <h2>What we do</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Team Trends</h3>
+            <p>xG, shot maps, PPDA, and form. No jargon walls—just the bits that matter.</p>
+          </div>
+          <div class="card">
+            <h3>Player Profiles</h3>
+            <p>Radar charts and comps to spot rising value or tactical fit.</p>
+          </div>
+          <div class="card">
+            <h3>Transfer Intel</h3>
+            <p>Price vs. performance deltas that frame the real story behind deals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="container grid-2">
+        <div>
+          <h2>Subscribe</h2>
+          <p>Get one concise email per week. No spam. Unsubscribe anytime.</p>
+          <form action="https://formspree.io/f/mayvlvbo" method="POST" class="form">
+            <input type="email" name="email" placeholder="you@domain.com" required>
+            <button type="submit" class="btn primary">Join the list</button>
+          </form>
+          <p class="fineprint">Using Formspree for now; we can swap to Zoho/forms or Buttondown later.</p>
+        </div>
+        <div class="card">
+          <h3>Media Kit</h3>
+          <p>Logos, brand colors, and usage rules for partners.</p>
+          <a class="btn ghost" href="/assets/ddanalysis-media-kit.pdf">Download</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>For partnerships and enquiries: <a href="mailto:hello@ddanalysis.co.uk">hello@ddanalysis.co.uk</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> DD Analysis. All rights reserved.</div>
+      <div class="small">London, UK</div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
